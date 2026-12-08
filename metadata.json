@@ -1,0 +1,6 @@
+{
+  "name": "果集通｜蔬果集貨智慧管理系統",
+  "description": "果集通蔬果集貨智慧管理系統：整合貨主管理、蔬果品項、每日收貨登記、出貨追蹤、日報表與權限控管的商業管理平台，預留 Supabase 與 Vercel 部署架構。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
